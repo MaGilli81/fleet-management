@@ -91,3 +91,7 @@ If the drift report comes back clean, stop there. You learned that cheaply.
 I'm Matt Gilliam, a platform engineer. I spent five years as a hybrid cloud edge engineer, onboarding application teams onto Google Distributed Cloud edge clusters and running GitOps and fleets in production. The costs listed above are the ones I ran into.
 
 You're welcome to reuse the ideas and adapt the diagrams. A link back is appreciated. If you would draw any of this differently, open an issue.
+
+## License
+
+The deck, diagrams and text are licensed under [CC BY 4.0](LICENSE).
